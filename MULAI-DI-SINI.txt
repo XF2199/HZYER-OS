@@ -1,0 +1,14 @@
+HZYEROS - MULAI DI SINI
+
+1. Ekstrak ZIP ini.
+2. Cara paling mudah membuat APK: upload ISI folder ini ke repository GitHub.
+3. Buka tab Actions.
+4. Pilih "Build HZYEROS APK" lalu klik Run workflow.
+5. Setelah selesai, download artifact "HZYEROS-debug".
+6. Ekstrak artifact dan install app-debug.apk ke HP.
+
+PENTING:
+- Launcher ini harus diatur sebagai Home app default agar tampil saat menekan tombol Home.
+- Aplikasi internal seperti browser WebView dan File Explorer tampil dalam floating desktop windows.
+- Chrome/Firefox/Edge asli adalah aplikasi Android eksternal. Mereka akan memakai jendela pop-up hanya bila fitur Android/One UI di perangkat mendukungnya.
+- Browser internal menggunakan Android System WebView, bukan binary Microsoft Edge.
